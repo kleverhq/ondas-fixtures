@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "description": "Packed wire array with readable elements.",
+  "artifact": {
+    "file": "waveform.wlf",
+    "format": "wlf",
+    "size": 49152,
+    "sha256": "24276093779da08eb4af8693d101d16faa664793c30eba970c72457935db699a"
+  },
+  "provenance": {
+    "kind": "authored",
+    "license": "MIT"
+  },
+  "tags": ["arrays", "bits", "hierarchy", "values"],
+  "oracle": {
+    "schema": 1,
+    "open": { "result": "ok" },
+    "metadata": {
+      "timescale": { "factor": 1, "unit": "ps" },
+      "time_span": { "first": "0", "last": "2000" }
+    },
+    "hierarchy": {
+      "scopes": [
+        { "path": ["top"], "kind": "module", "definition_name": "top" }
+      ],
+      "variables": [
+        {
+          "path": ["top", "lut[0]"],
+          "kind": "wire",
+          "range": { "msb": 1, "lsb": 0 },
+          "signal": "lut-0"
+        },
+        {
+          "path": ["top", "lut[1]"],
+          "kind": "wire",
+          "range": { "msb": 1, "lsb": 0 },
+          "signal": "lut-1"
+        }
+      ]
+    },
+    "signals": {
+      "lut-0": {
+        "encoding": { "kind": "bits", "width": 2 },
+        "samples": [
+          { "time": "0", "value": { "bits": "01" } },
+          { "time": "1000", "value": { "bits": "01" } }
+        ]
+      },
+      "lut-1": {
+        "encoding": { "kind": "bits", "width": 2 },
+        "samples": [
+          { "time": "0", "value": { "bits": "10" } },
+          { "time": "1000", "value": { "bits": "10" } }
+        ]
+      }
+    }
+  }
+}
