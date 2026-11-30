@@ -1103,8 +1103,7 @@
       },
       "message": {
         "encoding": {
-          "kind": "bits",
-          "width": 32
+          "kind": "string"
         },
         "windows": [
           {
@@ -1115,19 +1114,19 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "01100001011000100110001101100100"
+                  "string": "abcd"
                 }
               },
               {
                 "time": "4000000",
                 "value": {
-                  "bits": "01101110011001010111100001110100"
+                  "string": "next"
                 }
               },
               {
                 "time": "9000000",
                 "value": {
-                  "bits": "01100100011011110110111001100101"
+                  "string": "done"
                 }
               }
             ]
@@ -1136,8 +1135,7 @@
       },
       "reverse_message": {
         "encoding": {
-          "kind": "bits",
-          "width": 32
+          "kind": "string"
         },
         "windows": [
           {
@@ -1148,19 +1146,19 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "01010111010110000101100101011010"
+                  "string": "WXYZ"
                 }
               },
               {
                 "time": "4000000",
                 "value": {
-                  "bits": "01101100011000010111001101110100"
+                  "string": "last"
                 }
               },
               {
                 "time": "9000000",
                 "value": {
-                  "bits": "01101000011011110110110001100100"
+                  "string": "hold"
                 }
               }
             ]
@@ -1169,8 +1167,7 @@
       },
       "\\message.with.dot\\": {
         "encoding": {
-          "kind": "bits",
-          "width": 32
+          "kind": "string"
         },
         "windows": [
           {
@@ -1181,13 +1178,13 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "01101110011000010110110101100101"
+                  "string": "name"
                 }
               },
               {
                 "time": "4000000",
                 "value": {
-                  "bits": "01101101011011110111001001100101"
+                  "string": "more"
                 }
               }
             ]
@@ -1196,8 +1193,7 @@
       },
       "\\slash\\\\name\\": {
         "encoding": {
-          "kind": "bits",
-          "width": 32
+          "kind": "string"
         },
         "windows": [
           {
@@ -1208,7 +1204,7 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "01110000011000010111010001101000"
+                  "string": "path"
                 }
               }
             ]
@@ -1217,8 +1213,7 @@
       },
       "with_nul": {
         "encoding": {
-          "kind": "bits",
-          "width": 24
+          "kind": "string"
         },
         "windows": [
           {
@@ -1229,7 +1224,7 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "010000010000000001000010"
+                  "string": "AB"
                 }
               }
             ]
@@ -1238,8 +1233,7 @@
       },
       "non_ascii": {
         "encoding": {
-          "kind": "bits",
-          "width": 16
+          "kind": "string"
         },
         "windows": [
           {
@@ -1250,7 +1244,7 @@
               {
                 "time": "0",
                 "value": {
-                  "bits": "0110000110100000"
+                  "string": "a "
                 }
               }
             ]

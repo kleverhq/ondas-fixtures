@@ -35,10 +35,10 @@ Selection preserves the argument order and rejects unknown or repeated fixtures.
 | GHW | 107 | 73 | 5094 | 5168 |
 | SHM | 86 | 36 | 1031 | 1066 |
 | VCD | 110 | 27 | 7857 | 7884 |
-| VWDB | 90 | 4 | 1469 | 1473 |
+| VWDB | 91 | 4 | 1469 | 1473 |
 | WDB | 321 | 576 | 4589 | 5166 |
 | WLF | 91 | 138 | 1164 | 1302 |
-| **Total** | **962** | **1121** | **23919** | **25040** |
+| **Total** | **963** | **1121** | **23920** | **25040** |
 
 ## Layout
 
