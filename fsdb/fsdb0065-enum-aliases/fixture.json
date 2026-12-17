@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "description": "Wire and enum declarations share bit histories in both declaration orders.",
+  "artifact": {
+    "file": "waveform.fsdb",
+    "format": "fsdb",
+    "size": 8122,
+    "sha256": "2c9c66e973b0db637b90136e48498c7839c3b58ce775aea100c24ed0ec4ac9ae"
+  },
+  "provenance": {
+    "kind": "authored",
+    "license": "MIT"
+  },
+  "tags": [
+    "aliases",
+    "enumerations",
+    "bits",
+    "hierarchy",
+    "values"
+  ],
+  "oracle": {
+    "schema": 1,
+    "open": {
+      "result": "ok"
+    },
+    "metadata": {
+      "timescale": {
+        "factor": 1,
+        "unit": "ps"
+      },
+      "time_span": {
+        "first": "0",
+        "last": "20"
+      }
+    },
+    "hierarchy": {
+      "scopes": [
+        {
+          "path": [
+            "top"
+          ],
+          "kind": "module"
+        },
+        {
+          "path": [
+            "top",
+            "u"
+          ],
+          "kind": "module"
+        }
+      ],
+      "variables": [
+        {
+          "path": [
+            "top",
+            "bits_out"
+          ],
+          "kind": "wire",
+          "signal": "a",
+          "type_name": null,
+          "enumeration": null
+        },
+        {
+          "path": [
+            "top",
+            "typed_out"
+          ],
+          "kind": "enum",
+          "signal": "b",
+          "type_name": "state_t",
+          "enumeration": {
+            "name": "state_t",
+            "variants": [
+              {
+                "encoded": "00000000",
+                "label": "Idle"
+              },
+              {
+                "encoded": "00101010",
+                "label": "Busy"
+              }
+            ]
+          }
+        },
+        {
+          "path": [
+            "top",
+            "u",
+            "typed_in"
+          ],
+          "kind": "enum",
+          "signal": "a",
+          "type_name": "state_t",
+          "enumeration": {
+            "name": "state_t",
+            "variants": [
+              {
+                "encoded": "00000000",
+                "label": "Idle"
+              },
+              {
+                "encoded": "00101010",
+                "label": "Busy"
+              }
+            ]
+          }
+        },
+        {
+          "path": [
+            "top",
+            "u",
+            "bits_in"
+          ],
+          "kind": "wire",
+          "signal": "b",
+          "type_name": null,
+          "enumeration": null
+        }
+      ]
+    },
+    "signals": {
+      "a": {
+        "encoding": {
+          "kind": "bits",
+          "width": 8
+        },
+        "samples": [
+          {
+            "time": "0",
+            "value": {
+              "bits": "00000000"
+            },
+            "changed_at": null
+          },
+          {
+            "time": "10",
+            "value": {
+              "bits": "00101010"
+            },
+            "changed_at": "10"
+          },
+          {
+            "time": "20",
+            "value": {
+              "bits": "00000000"
+            },
+            "changed_at": "20"
+          }
+        ],
+        "windows": [
+          {
+            "start": "0",
+            "end": "20",
+            "initial": null,
+            "changes": [
+              {
+                "time": "0",
+                "value": {
+                  "bits": "00000000"
+                }
+              },
+              {
+                "time": "10",
+                "value": {
+                  "bits": "00101010"
+                }
+              },
+              {
+                "time": "20",
+                "value": {
+                  "bits": "00000000"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "b": {
+        "encoding": {
+          "kind": "bits",
+          "width": 8
+        },
+        "samples": [
+          {
+            "time": "0",
+            "value": {
+              "bits": "00101010"
+            },
+            "changed_at": null
+          },
+          {
+            "time": "10",
+            "value": {
+              "bits": "00000000"
+            },
+            "changed_at": "10"
+          },
+          {
+            "time": "20",
+            "value": {
+              "bits": "00101010"
+            },
+            "changed_at": "20"
+          }
+        ],
+        "windows": [
+          {
+            "start": "0",
+            "end": "20",
+            "initial": null,
+            "changes": [
+              {
+                "time": "0",
+                "value": {
+                  "bits": "00101010"
+                }
+              },
+              {
+                "time": "10",
+                "value": {
+                  "bits": "00000000"
+                }
+              },
+              {
+                "time": "20",
+                "value": {
+                  "bits": "00101010"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

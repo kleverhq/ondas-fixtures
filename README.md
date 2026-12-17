@@ -30,7 +30,7 @@ Selection preserves the argument order and rejects unknown or repeated fixtures.
 
 | Format | Fixtures | JSON (MB) | Waveforms (MB) | Total (MB) |
 | --- | ---: | ---: | ---: | ---: |
-| FSDB | 60 | 160 | 142 | 303 |
+| FSDB | 61 | 160 | 142 | 303 |
 | FST | 97 | 107 | 2573 | 2680 |
 | GHW | 107 | 73 | 5094 | 5168 |
 | SHM | 86 | 36 | 1031 | 1066 |
@@ -38,7 +38,7 @@ Selection preserves the argument order and rejects unknown or repeated fixtures.
 | VWDB | 91 | 4 | 1469 | 1473 |
 | WDB | 321 | 576 | 4589 | 5166 |
 | WLF | 91 | 138 | 1164 | 1302 |
-| **Total** | **963** | **1121** | **23920** | **25040** |
+| **Total** | **964** | **1121** | **23920** | **25040** |
 
 ## Layout
 
